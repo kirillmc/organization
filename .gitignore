@@ -1,0 +1,5 @@
+configs/.env
+configs/docker-data
+.idea
+tests
+!tests/mocks/mocks.go
